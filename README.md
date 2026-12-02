@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  🎬 <a href="https://drive.google.com/file/d/1FUJ9rCNyVPOKD08zF9GEuYVRw5H66kmP/view?usp=sharing"><strong>Assista ao vídeo de apresentação — ResolveLar Parte 5</strong></a>
+  🎬 <a href="https://drive.google.com/file/d/1sBrKl8C3noZBioD_IISHl8rDXsaMYnyv/view?usp=sharing"><strong>Assista ao vídeo de apresentação — ResolveLar Parte 5</strong></a>
 </p>
 
 ## Equipe
